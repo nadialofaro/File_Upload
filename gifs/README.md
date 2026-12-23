@@ -3,7 +3,7 @@
 <p1>Here lies my graveyard of peanutbutter jifs, each of which have been hancrafted by moi with utmost care and love </p1>
 
 
-SPACE CONTENT
+<h1> SPACE CONTENT </h1>
 https://raw.githubusercontent.com/nadialofaro/File_Upload/refs/heads/main/gifs/Moon-GIF.gif
 
 https://raw.githubusercontent.com/nadialofaro/File_Upload/refs/heads/main/gifs/moonbw2.gif
@@ -11,11 +11,11 @@ https://raw.githubusercontent.com/nadialofaro/File_Upload/refs/heads/main/gifs/m
 https://github.com/nadialofaro/File_Upload/blob/main/gifs/stars.gif?raw=true
 
 
-BACKGROUNDS
+<h1> BACKGROUNDS </h1>
 https://github.com/nadialofaro/File_Upload/blob/main/gifs/purple-background.gif?raw=true
 
 https://raw.githubusercontent.com/nadialofaro/File_Upload/refs/heads/main/gifs/purple-background-2.gif
 
 
-PHOTOS
+<h1> PHOTOS </h1>
 https://raw.githubusercontent.com/nadialofaro/File_Upload/refs/heads/main/gifs/seeing-stars.gif
