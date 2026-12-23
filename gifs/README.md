@@ -13,3 +13,7 @@ BACKGROUNDS
 https://github.com/nadialofaro/File_Upload/blob/main/gifs/purple-background.gif?raw=true
 
 https://raw.githubusercontent.com/nadialofaro/File_Upload/refs/heads/main/gifs/purple-background-2.gif
+
+
+PHOTOS
+https://raw.githubusercontent.com/nadialofaro/File_Upload/refs/heads/main/gifs/seeing-stars.gif
