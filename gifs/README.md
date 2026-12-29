@@ -18,8 +18,9 @@ https://raw.githubusercontent.com/nadialofaro/File_Upload/refs/heads/main/gifs/p
 
 
 <h1> PHOTOS </h1>
-https://raw.githubusercontent.com/nadialofaro/File_Upload/refs/heads/main/gifs/seeing-stars.gif
-https://raw.githubusercontent.com/nadialofaro/File_Upload/refs/heads/main/gifs/seeing-stars-colour.gif
-https://raw.githubusercontent.com/nadialofaro/File_Upload/refs/heads/main/gifs/seeing-stars-colour-3.gif
-https://raw.githubusercontent.com/nadialofaro/File_Upload/refs/heads/main/gifs/seeing-stars-colour-1.gif
+<p> https://raw.githubusercontent.com/nadialofaro/File_Upload/refs/heads/main/gifs/seeing-stars.gif <br>
+https://raw.githubusercontent.com/nadialofaro/File_Upload/refs/heads/main/gifs/seeing-stars-colour.gif <br>
+https://raw.githubusercontent.com/nadialofaro/File_Upload/refs/heads/main/gifs/seeing-stars-colour-3.gif <br>
+https://raw.githubusercontent.com/nadialofaro/File_Upload/refs/heads/main/gifs/seeing-stars-colour-1.gif <br>
 
+</p>
